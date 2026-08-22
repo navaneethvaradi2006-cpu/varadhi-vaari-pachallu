@@ -1,0 +1,758 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Varadhi Vaari Pachallu | Authentic Village Pickles</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="navbar">
+
+        <div class="logo">
+            <span>🥭</span>
+            <div>
+                <h2>Varadhi Vaari</h2>
+                <p>PACHALLU</p>
+            </div>
+        </div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#products">Our Pickles</a>
+            <a href="#about">About Us</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <button class="cart-btn" onclick="toggleCart()">
+    🛒 Cart <span id="cartCount">0</span>
+</button>
+
+    </header>
+
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+
+            <p class="small-title">🌿 AUTHENTIC VILLAGE TASTE</p>
+
+            <h1>
+                Mana Oori Ruchi...
+                <span>Mana Intiki!</span>
+            </h1>
+
+            <p class="hero-description">
+                Traditional homemade pickles prepared with fresh ingredients,
+                authentic recipes and the love of our village kitchens.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#products" class="primary-btn">
+                    Explore Pickles →
+                </a>
+
+                <a href="#about" class="secondary-btn">
+                    Our Story
+                </a>
+            </div>
+
+        </div>
+
+        <div class="hero-badge">
+            <strong>100%</strong>
+            <span>Homemade<br>Goodness</span>
+        </div>
+
+    </section>
+
+
+    <!-- Trust Section -->
+    <section class="trust-section">
+
+        <div class="trust-item">
+            <span>🌱</span>
+            <div>
+                <h3>Fresh Ingredients</h3>
+                <p>Selected with care</p>
+            </div>
+        </div>
+
+        <div class="trust-item">
+            <span>🏡</span>
+            <div>
+                <h3>Homemade Taste</h3>
+                <p>Traditional recipes</p>
+            </div>
+        </div>
+
+        <div class="trust-item">
+            <span>❤️</span>
+            <div>
+                <h3>Made With Love</h3>
+                <p>From our family to yours</p>
+            </div>
+        </div>
+
+        <div class="trust-item">
+            <span>🚚</span>
+            <div>
+                <h3>Doorstep Delivery</h3>
+                <p>Freshly packed for you</p>
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- Products Section -->
+    <section class="products-section" id="products">
+
+        <div class="section-heading">
+            <p>OUR SPECIALITIES</p>
+
+            <h2>
+                Taste the Tradition
+            </h2>
+
+            <span>
+                Handcrafted pickles made from recipes passed down through generations.
+            </span>
+        </div>
+
+
+        <div class="product-grid">
+
+            <!-- Product 1 -->
+            <div class="product-card">
+
+                <div class="product-image mango">
+    <img src="images/avakaya.jpg" alt="Andhra Avakaya">
+    <span class="popular">BEST SELLER</span>
+</div>
+
+                <div class="product-info">
+
+                    <p class="product-category">TRADITIONAL</p>
+
+                    <h3>Andhra Avakaya</h3>
+
+                    <p>
+                        Spicy raw mango pickle prepared in authentic Andhra style.
+                    </p>
+
+                    <div class="product-bottom">
+
+                        <strong>₹180</strong>
+
+                        <button onclick="addToCart('Andhra Avakaya', 180)">
+    Add +
+</button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Product 2 -->
+            <div class="product-card">
+
+                <div class="product-image gongura">
+    <img src="images/gongura.jpg" alt="Gongura Pachadi">
+</div>
+
+                <div class="product-info">
+
+                    <p class="product-category">SPECIAL</p>
+
+                    <h3>Gongura Pachadi</h3>
+
+                    <p>
+                        Authentic Andhra gongura pickle with a perfect spicy kick.
+                    </p>
+
+                    <div class="product-bottom">
+
+                        <strong>₹160</strong>
+
+                        <button onclick="addToCart('Gongura Pachadi', 160)">
+    Add +
+</button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Product 3 -->
+            <div class="product-card">
+
+                <div class="product-image lemon">
+    <img src="images/lemon.jpg" alt="Lemon Pickle">
+</div>
+
+                <div class="product-info">
+
+                    <p class="product-category">CLASSIC</p>
+
+                    <h3>Lemon Pickle</h3>
+
+                    <p>
+                        Tangy lemon pickle made using traditional homemade methods.
+                    </p>
+
+                    <div class="product-bottom">
+
+                        <strong>₹150</strong>
+
+                        <button onclick="addToCart('Lemon Pickle', 150)">
+    Add +
+</button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Product 4 -->
+            <div class="product-card">
+
+                <div class="product-image chilli">
+    <img src="images/chilli.jpg" alt="Red Chilli Pickle">
+</div>
+
+                <div class="product-info">
+
+                    <p class="product-category">SPICY</p>
+
+                    <h3>Red Chilli Pickle</h3>
+
+                    <p>
+                        Fiery red chilli pickle for those who love bold flavours.
+                    </p>
+
+                    <div class="product-bottom">
+
+                        <strong>₹170</strong>
+
+                        <button onclick="addToCart('Red Chilli Pickle', 170)">
+    Add +
+</button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="view-all">
+            <button>View All Pickles →</button>
+        </div>
+
+    </section>
+
+
+    <!-- About Section -->
+    <section class="about-section" id="about">
+
+        <div class="about-image">
+            🏡
+        </div>
+
+        <div class="about-content">
+
+            <p class="section-label">OUR STORY</p>
+
+            <h2>
+                From Our Village Kitchen
+                <span>To Your Dining Table</span>
+            </h2>
+
+            <p>
+                Varadhi Vaari Pachallu was born from a simple love for authentic
+                Andhra flavours. Our pickles are prepared using traditional
+                recipes, fresh ingredients and time-tested methods.
+            </p>
+
+            <p>
+                Every jar carries the taste of our village, the warmth of our
+                family and the memories of homemade food.
+            </p>
+
+            <button class="story-btn">
+                Discover Our Story →
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+
+        <div>
+            <p class="section-label">GET IN TOUCH</p>
+            <h2>Have a question?</h2>
+            <p>We would love to hear from you.</p>
+        </div>
+
+        <div class="contact-details">
+            <p>📞 +91 XXXXX XXXXX</p>
+            <p>📧 hello@varadhivaari.com</p>
+            <p>📍 Andhra Pradesh, India</p>
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <div class="footer-logo">
+            🥭 <strong>Varadhi Vaari Pachallu</strong>
+        </div>
+
+        <p>
+            Mana Oori Ruchi... Mana Intiki! ❤️
+        </p>
+
+        <p class="copyright">
+            © 2026 Varadhi Vaari Pachallu. All Rights Reserved.
+        </p>
+
+    </footer>
+    <div class="cart-panel" id="cartPanel">
+
+    <div class="cart-header">
+        <h2>Your Cart 🛒</h2>
+        <button onclick="toggleCart()">✕</button>
+    </div>
+
+    <div id="cartItems">
+        <p class="empty-cart">Your cart is empty 🥭</p>
+    </div>
+
+    <div class="cart-footer">
+        <div class="cart-total">
+            <span>Total</span>
+            <strong>₹<span id="cartTotal">0</span></strong>
+        </div>
+
+        <button class="checkout-btn" onclick="checkout()">
+            Checkout →
+        </button>
+    </div>
+
+</div>
+<!-- CHECKOUT FORM -->
+
+<div class="checkout-panel" id="checkoutPanel">
+
+    <div class="checkout-header">
+        <h2>Checkout 🛒</h2>
+        <button onclick="closeCheckout()">✕</button>
+    </div>
+
+    <div class="checkout-content">
+
+        <h3>Customer Details</h3>
+
+        <input type="text" id="customerName" placeholder="Your Name">
+
+        <input type="tel" id="customerPhone" placeholder="Phone Number">
+
+        <textarea id="customerAddress" placeholder="Delivery Address"></textarea>
+
+        <div class="checkout-row">
+
+            <input type="text" id="customerCity" placeholder="City">
+
+            <input type="text" id="customerPincode" placeholder="Pincode">
+
+        </div>
+
+        <h3 class="order-title">Order Summary</h3>
+
+        <div id="checkoutItems"></div>
+
+        <div class="checkout-total">
+
+            <span>Total Amount</span>
+
+            <strong>₹<span id="checkoutTotal">0</span></strong>
+
+        </div>
+        <div id="upiSection" class="upi-section">
+
+    <h3>Scan & Pay 📱</h3>
+
+    <p>Scan this QR code using any UPI app</p>
+
+    <div id="qrCode"></div>
+
+    <p class="upi-id">
+        UPI ID: <strong>varad.na@ptaxis</strong>
+    </p>
+
+</div>
+
+        <button class="place-order-btn" onclick="placeOrder()">
+            Place Order ❤️
+        </button>
+        <button class="upi-btn" onclick="payViaUPI()">
+    Pay via UPI 💳
+</button>
+
+    </div>
+
+</div>
+
+
+    <!-- Simple Cart Script -->
+    <script>
+
+    let cart = [];
+
+    function addToCart(name, price) {
+
+        let existingProduct = cart.find(item => item.name === name);
+
+        if (existingProduct) {
+
+            existingProduct.quantity++;
+
+        } else {
+
+            cart.push({
+                name: name,
+                price: price,
+                quantity: 1
+            });
+
+        }
+
+        updateCart();
+        openCart();
+    }
+
+
+    function updateCart() {
+
+        let cartItems = document.getElementById("cartItems");
+        let cartCount = document.getElementById("cartCount");
+        let cartTotal = document.getElementById("cartTotal");
+
+        cartItems.innerHTML = "";
+
+        let totalItems = 0;
+        let totalPrice = 0;
+
+
+        if (cart.length === 0) {
+
+            cartItems.innerHTML =
+                '<p class="empty-cart">Your cart is empty 🥭</p>';
+
+        } else {
+
+            cart.forEach((item, index) => {
+
+                totalItems += item.quantity;
+
+                totalPrice += item.price * item.quantity;
+
+
+                cartItems.innerHTML += `
+                    <div class="cart-item">
+
+                        <div>
+                            <h3>${item.name}</h3>
+                            <p>₹${item.price} × ${item.quantity}</p>
+                        </div>
+
+                        <div class="quantity-controls">
+
+                            <button onclick="changeQuantity(${index}, -1)">
+                                −
+                            </button>
+
+                            <span>${item.quantity}</span>
+
+                            <button onclick="changeQuantity(${index}, 1)">
+                                +
+                            </button>
+
+                        </div>
+
+                    </div>
+                `;
+
+            });
+
+        }
+
+
+        cartCount.textContent = totalItems;
+
+        cartTotal.textContent = totalPrice;
+
+    }
+
+
+    function changeQuantity(index, change) {
+
+        cart[index].quantity += change;
+
+
+        if (cart[index].quantity <= 0) {
+
+            cart.splice(index, 1);
+
+        }
+
+
+        updateCart();
+
+    }
+
+
+    function toggleCart() {
+
+        document
+            .getElementById("cartPanel")
+            .classList.toggle("active");
+
+    }
+
+
+    function openCart() {
+
+        document
+            .getElementById("cartPanel")
+            .classList.add("active");
+
+    }
+
+
+  function checkout() {
+
+    if (cart.length === 0) {
+        alert("Your cart is empty! 🥭");
+        return;
+    }
+
+    document.getElementById("cartPanel")
+        .classList.remove("active");
+
+    document.getElementById("checkoutPanel")
+        .classList.add("active");
+
+    displayCheckout();
+    generateQR();
+}
+function displayCheckout() {
+
+    let checkoutItems =
+        document.getElementById("checkoutItems");
+
+    let checkoutTotal =
+        document.getElementById("checkoutTotal");
+
+    checkoutItems.innerHTML = "";
+
+    let total = 0;
+
+    cart.forEach(item => {
+
+        let itemTotal = item.price * item.quantity;
+
+        total += itemTotal;
+
+        checkoutItems.innerHTML += `
+            <div class="checkout-item">
+
+                <span>
+                    ${item.name} × ${item.quantity}
+                </span>
+
+                <strong>
+                    ₹${itemTotal}
+                </strong>
+
+            </div>
+        `;
+
+    });
+
+    checkoutTotal.textContent = total;
+
+}
+function generateQR() {
+
+    if (cart.length === 0) {
+        return;
+    }
+
+    let total = 0;
+
+    cart.forEach(item => {
+        total += item.price * item.quantity;
+    });
+
+    let upiId = "varad.na@ptaxis";
+
+    let upiLink =
+        "upi://pay?pa=" + encodeURIComponent(upiId) +
+        "&pn=" + encodeURIComponent("Varadhi Vaari Pachallu") +
+        "&am=" + total +
+        "&cu=INR";
+
+    let qrContainer = document.getElementById("qrCode");
+
+    qrContainer.innerHTML = "";
+
+    new QRCode(qrContainer, {
+        text: upiLink,
+        width: 220,
+        height: 220
+    });
+}
+
+function closeCheckout() {
+
+    document.getElementById("checkoutPanel")
+        .classList.remove("active");
+
+}
+function placeOrder() {
+
+    let name =
+        document.getElementById("customerName").value.trim();
+
+    let phone =
+        document.getElementById("customerPhone").value.trim();
+
+    let address =
+        document.getElementById("customerAddress").value.trim();
+
+    let city =
+        document.getElementById("customerCity").value.trim();
+
+    let pincode =
+        document.getElementById("customerPincode").value.trim();
+
+
+    if (
+        name === "" ||
+        phone === "" ||
+        address === "" ||
+        city === "" ||
+        pincode === ""
+    ) {
+
+        alert("Please fill all customer details!");
+
+        return;
+    }
+
+
+    let message = "";
+
+    message += "*NEW ORDER - VARADHI VAARI PACHALLU*\n\n";
+
+    message += "*Customer Details*\n";
+
+    message += "Name: " + name + "\n";
+    message += "Phone: " + phone + "\n";
+    message += "Address: " + address + "\n";
+    message += "City: " + city + "\n";
+    message += "Pincode: " + pincode + "\n\n";
+
+
+    message += "*Order Details*\n";
+
+
+    let total = 0;
+
+
+    cart.forEach(item => {
+
+        let itemTotal =
+            item.price * item.quantity;
+
+        total += itemTotal;
+
+        message +=
+            "• " +
+            item.name +
+            " × " +
+            item.quantity +
+            " = ₹" +
+            itemTotal +
+            "\n";
+
+    });
+
+
+    message += "\n*Total Amount: ₹" + total + "*\n\n";
+
+    message += "Thank you for ordering from Varadhi Vaari Pachallu!";
+
+
+    let whatsappNumber = "917989774003";
+
+
+    let whatsappURL =
+        "https://wa.me/" +
+        whatsappNumber +
+        "?text=" +
+        encodeURIComponent(message);
+
+
+    window.open(whatsappURL, "_blank");
+
+
+    cart = [];
+
+    updateCart();
+
+    closeCheckout();
+
+}
+function payViaUPI() {
+
+    generateQR();
+
+    document.getElementById("upiSection").scrollIntoView({
+        behavior: "smooth"
+    });
+
+}
+
+</script>
+
+</body>
+</html> 
